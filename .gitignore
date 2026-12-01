@@ -1,0 +1,21 @@
+**/node_modules
+**/vendor
+**/.env
+**/dist
+**/storage/logs/*
+
+/.pilot/
+
+# Local environment and generated files
+**/.env.*
+!**/.env.example
+!/frontend/.env.pilot
+/backend/database/*.sqlite*
+/backend/storage/framework/cache/data/*
+!/backend/storage/framework/cache/data/.gitkeep
+/backend/storage/framework/sessions/*
+!/backend/storage/framework/sessions/.gitkeep
+/backend/storage/framework/views/*
+!/backend/storage/framework/views/.gitkeep
+!/backend/storage/logs/.gitkeep
+~$*.docx

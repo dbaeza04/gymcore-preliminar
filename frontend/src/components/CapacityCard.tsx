@@ -1,0 +1,3 @@
+import type { Capacity } from '../types'
+
+export default function CapacityCard({capacity}:{capacity:Capacity}){return <div className="capacity-card"><div className="capacity-top"><span>AFORO EN TIEMPO REAL</span><span className={`capacity-status ${capacity.status}`}>{capacity.status==='green'?'Disponible':capacity.status==='yellow'?'Moderado':'Casi lleno'}</span></div><div className="capacity-value"><strong>{capacity.current}</strong><span>/ {capacity.maximum} personas</span></div><div className="capacity-track"><i style={{width:`${Math.min(100,capacity.percentage)}%`}}/></div><small>Actualización automática cada 15 segundos</small></div>}
